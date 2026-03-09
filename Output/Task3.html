@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JS Task3</title>
+</head>
+<body>
+
+<h2>Open Console to See Output</h2>
+
+<script>
+
+// ================= SECTION 1 =================
+console.log("SECTION 1 – If / If Else");
+
+let num = 15;
+if(num > 10){
+console.log("Number is big");
+}
+
+let age = 20;
+if(age >= 18){
+console.log("Eligible to vote");
+}else{
+console.log("Not eligible to vote");
+}
+
+let temperature = 35;
+if(temperature > 30){
+console.log("Hot");
+}else{
+console.log("Cool");
+}
+
+let number = -5;
+if(number >= 0){
+console.log("Positive");
+}else{
+console.log("Negative");
+}
+
+let n = 8;
+if(n % 2 == 0){
+console.log("Even");
+}else{
+console.log("Odd");
+}
+
+
+// ================= SECTION 2 =================
+console.log("SECTION 2 – Else If");
+
+let marks = 75;
+
+if(marks >= 90){
+console.log("Grade A");
+}
+else if(marks >= 70){
+console.log("Grade B");
+}
+else if(marks >= 50){
+console.log("Grade C");
+}
+else{
+console.log("Fail");
+}
+
+let hour = 14;
+
+if(hour < 12){
+console.log("Morning");
+}
+else if(hour < 17){
+console.log("Afternoon");
+}
+else if(hour < 21){
+console.log("Evening");
+}
+else{
+console.log("Night");
+}
+
+let num2 = 0;
+
+if(num2 > 0){
+console.log("Positive");
+}
+else if(num2 < 0){
+console.log("Negative");
+}
+else{
+console.log("Zero");
+}
+
+let score = 80;
+
+if(score >= 100){
+console.log("Winner");
+}
+else if(score >= 50){
+console.log("Good");
+}
+else{
+console.log("Try again");
+}
+
+let a = 10, b = 25, c = 15;
+
+if(a > b && a > c){
+console.log("Largest:", a);
+}
+else if(b > a && b > c){
+console.log("Largest:", b);
+}
+else{
+console.log("Largest:", c);
+}
+
+
+// ================= SECTION 3 =================
+console.log("SECTION 3 – Switch");
+
+let day = 1;
+
+switch(day){
+case 1: console.log("Monday"); break;
+case 2: console.log("Tuesday"); break;
+case 3: console.log("Wednesday"); break;
+case 4: console.log("Thursday"); break;
+case 5: console.log("Friday"); break;
+case 6: console.log("Saturday"); break;
+case 7: console.log("Sunday"); break;
+}
+
+let trafficLight = "Red";
+
+switch(trafficLight){
+case "Red": console.log("Stop"); break;
+case "Yellow": console.log("Ready"); break;
+case "Green": console.log("Go"); break;
+}
+
+let month = "December";
+
+switch(month){
+case "December":
+case "January":
+case "February":
+console.log("Winter"); break;
+
+case "March":
+case "April":
+case "May":
+console.log("Summer"); break;
+
+case "June":
+case "July":
+case "August":
+console.log("Rainy"); break;
+}
+
+let role = "Admin";
+
+switch(role){
+case "Admin": console.log("Full Access"); break;
+case "User": console.log("Limited Access"); break;
+case "Guest": console.log("View Only"); break;
+}
+
+let grade = "A";
+
+switch(grade){
+case "A": console.log("Excellent"); break;
+case "B": console.log("Good"); break;
+case "C": console.log("Average"); break;
+default: console.log("Needs Improvement");
+}
+
+
+// ================= SECTION 4 =================
+console.log("SECTION 4 – For Loop");
+
+for(let i1=1;i1<=10;i1++){
+console.log(i1);
+}
+
+for(let i2=10;i2>=1;i2--){
+console.log(i2);
+}
+
+for(let i3=1;i3<=20;i3++){
+if(i3%2==0){
+console.log(i3);
+}
+}
+
+for(let i4=1;i4<=20;i4++){
+if(i4%2!=0){
+console.log(i4);
+}
+}
+
+for(let i5=1;i5<=10;i5++){
+console.log("5 x",i5,"=",5*i5);
+}
+
+
+// ================= SECTION 5 =================
+console.log("SECTION 5 – While Loop");
+
+let w1=1;
+while(w1<=5){
+console.log(w1);
+w1++;
+}
+
+let w2=5;
+while(w2>=1){
+console.log(w2);
+w2--;
+}
+
+let w3=1;
+while(w3<=10){
+if(w3%2==0){
+console.log(w3);
+}
+w3++;
+}
+
+let sum=0;
+let s=1;
+
+while(s<=10){
+sum+=s;
+s++;
+}
+
+console.log("Sum =",sum);
+
+let sq=1;
+while(sq<=5){
+console.log(sq*sq);
+sq++;
+}
+
+
+// ================= SECTION 6 =================
+console.log("SECTION 6 – Do While");
+
+let d=1;
+do{
+console.log(d);
+d++;
+}while(d<=5);
+
+let d2=5;
+do{
+console.log(d2);
+d2--;
+}while(d2>=1);
+
+let m=3;
+do{
+console.log(m);
+m+=3;
+}while(m<=30);
+
+let dv=1;
+do{
+if(dv%4==0){
+console.log(dv);
+}
+dv++;
+}while(dv<=20);
+
+let t=1;
+do{
+console.log(t);
+t++;
+}while(t<=10);
+
+
+// ================= SECTION 7 =================
+console.log("SECTION 7 – For Of");
+
+let str="javascript";
+
+for(let ch of str){
+console.log(ch);
+}
+
+let fruits=["apple","banana","orange"];
+
+for(let fruit of fruits){
+console.log(fruit);
+}
+
+let count=0;
+for(let c1 of str){
+count++;
+}
+
+console.log("Characters =",count);
+
+for(let ch of str){
+if("aeiou".includes(ch)){
+console.log(ch);
+}
+}
+
+let arr=[10,20,30];
+let total=0;
+
+for(let num1 of arr){
+total+=num1;
+}
+
+console.log("Sum =",total);
+
+
+// ================= SECTION 8 =================
+console.log("SECTION 8 – For In");
+
+let student={
+name:"Rahul",
+age:21,
+department:"CSE"
+};
+
+for(let key in student){
+console.log(student[key]);
+}
+
+for(let key in student){
+console.log(key);
+}
+
+for(let key in student){
+console.log(key,":",student[key]);
+}
+
+
+// ================= SECTION 9 =================
+console.log("SECTION 9 – Functions");
+
+function add(a,b){
+return a+b;
+}
+
+console.log("Addition =",add(10,5));
+
+function square(num){
+return num*num;
+}
+
+console.log("Square =",square(6));
+
+</script>
+
+</body>
+</html>
